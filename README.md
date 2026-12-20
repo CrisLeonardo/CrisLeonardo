@@ -152,9 +152,9 @@ I treat AI coding agents as engineering force multipliers within a disciplined w
 **Highlights:**
 - 📅 Conflict-free appointment scheduling & vaccine control
 - 📊 KPI dashboard with Chart.js + REST API endpoints
-- 🌐 Live production deployment on Render with CI
+- 🐳 Full Django + PostgreSQL architecture with CI workflows
 
-🔗 **[Live App](https://mi-mascota-o2sm.onrender.com)** · **[Repository](https://github.com/CrisLeonardo/mi-mascota)**
+🔗 **[Repository](https://github.com/CrisLeonardo/mi-mascota)**
 
 </td>
 </tr>
