@@ -1,25 +1,199 @@
-# Cristopher Leonardo Zepeda Esquivel
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Leonardo%20Zepeda&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI-Assisted%20Development&descSize=18&descAlignY=58&descColor=7dd3fc&animation=fadeIn" />
+</p>
 
-**Desarrollador full stack · React, Next.js, TypeScript y PostgreSQL**
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Leogin+for+restaurants;Full+Stack+%7C+AI-Assisted+Development;React+%2B+Next.js+%2B+TypeScript+%2B+PostgreSQL;Open+to+remote%2C+hybrid+and+on-site+roles;From+Guatemala+%F0%9F%87%AC%F0%9F%87%B9" alt="Typing SVG" />
+  </a>
+</p>
 
-El Progreso, Jutiapa, Guatemala · Ingeniería en Sistemas, pénsum cerrado en 2026 (Universidad Mariano Gálvez de Guatemala).
+<p align="center">
+  <a href="https://www.linkedin.com/in/cristopher-leonardo-zepeda-esquivel"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  &nbsp;
+  <a href="mailto:crisleonardo100@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://distleogin.com/"><img src="https://img.shields.io/badge/Leogin-Website-22c55e?style=for-the-badge" alt="Leogin website"/></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=CrisLeonardo&color=38bdf8&style=for-the-badge&label=Profile+Views"/>
+</p>
 
-Disponible para puestos remotos, híbridos y presenciales en Guatemala. [LinkedIn](https://www.linkedin.com/in/cristopher-leonardo-zepeda-esquivel)
+---
 
-## Leogin
+## 🧠 About Me
 
-Desarrollo una plataforma SaaS para restaurantes que reúne la carta con QR, los pedidos de mesa y mostrador, la pantalla de cocina, la caja, el inventario y la impresión de comandas. La aplicación web usa Next.js, React, TypeScript y Supabase/PostgreSQL. El proyecto incluye una aplicación de escritorio con Tauri y un agente de impresión para Windows.
+```typescript
+const leonardo = {
+  location:  "El Progreso, Jutiapa, Guatemala 🇬🇹",
+  role:      "Full Stack Developer",
+  education: "Systems Engineering — coursework completed in 2026, Universidad Mariano Gálvez de Guatemala",
+  building:  "Leogin — SaaS for restaurants",
+  focus:     ["Full Stack Development", "SaaS Products", "AI-Assisted Development"],
+  openTo:    ["Remote", "Hybrid", "On-site in Guatemala"],
+};
+```
 
-[Sitio de Leogin](https://distleogin.com/) · [Demo pública](https://demo.distleogin.com/) · [Repositorio principal](https://github.com/CrisLeonardo/Catalogos-Restaurantes) · [Documentación técnica de DistLEOGIN](https://github.com/CrisLeonardo/DistLEOGIN)
+- 🍽️ I develop **Leogin**, a restaurant platform that connects QR menus, orders, kitchen screens, checkout, inventory and receipt printing.
+- 🤖 I use **Claude Code, Google Antigravity (Gemini) and OpenAI Codex** to automate repetitive tasks, compare technical approaches and evaluate whether a feature serves the people using it.
 
-## Cómo trabajo con IA
+---
 
-Uso **Claude Code, Google Antigravity (Gemini) y Codex** para automatizar tareas repetitivas, explorar alternativas de diseño e implementación y evaluar si una funcionalidad aporta valor al usuario. Esto me ayuda a detectar casos que podría pasar por alto y a dedicar más tiempo a las decisiones de producto.
+## 🛠️ Tech Stack
 
-En Leogin, el flujo está documentado en [`AGENTS.md`](https://github.com/CrisLeonardo/Catalogos-Restaurantes/blob/main/AGENTS.md) y [`CLAUDE.md`](https://github.com/CrisLeonardo/Catalogos-Restaurantes/blob/main/CLAUDE.md). Los cambios pasan por ramas y pull requests. El [flujo de CI](https://github.com/CrisLeonardo/Catalogos-Restaurantes/blob/main/.github/workflows/ci.yml) comprueba tipos, ejecuta pruebas unitarias y corre pruebas de flujos completos con Playwright.
+### 🌐 Frontend
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-## Tecnologías
+### ⚙️ Backend & Databases
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</p>
 
-**Web:** React, Next.js, TypeScript, JavaScript, HTML y CSS.  
-**Backend y datos:** Python, FastAPI, APIs REST, PostgreSQL y Supabase.  
-**Herramientas:** Git, GitHub Actions, Docker y Playwright.
+### 🤖 AI Tools & Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/Antigravity%20%2F%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Neural%20Networks-FF6B6B?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-F97316?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI--Augmented%20Dev-10B981?style=for-the-badge&logo=sparkles&logoColor=white"/>
+</p>
+
+### ☁️ Cloud, DevOps & Tools
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CrisLeonardo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
+  &nbsp;
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CrisLeonardo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=CrisLeonardo&theme=tokyonight&hide_border=true&background=0d1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td colspan="2">
+
+### 🍽️ Leogin — SaaS Platform for Restaurants
+> A multi-restaurant platform that connects the dining room, kitchen and checkout, from a guest scanning the QR menu to a team closing out its sales.
+
+**Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` `Tauri`
+
+**Highlights**
+- 📲 Digital menus and orders from the table or the counter
+- 🍳 Kitchen display, checkout, inventory and receipt printing
+- 🖥️ Desktop app and print agent for Windows
+- ✅ GitHub Actions with unit and end-to-end tests using Playwright
+
+[Website](https://distleogin.com/) · [Live demo](https://demo.distleogin.com/) · [Main repository](https://github.com/CrisLeonardo/Catalogos-Restaurantes) · [DistLEOGIN technical docs](https://github.com/CrisLeonardo/DistLEOGIN)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🏋️ GymAI — Neural Network Fitness System
+> **Thesis project** — AI-powered platform that automates personalized nutrition & training plans for a real gym using artificial neural networks.
+
+**Stack:** `Python` `TensorFlow` `React` `Node.js` `PostgreSQL`
+
+**Highlights:**
+- 🧬 Custom-trained neural network on real user biometrics
+- 📊 Dynamic plan generation based on goals & body composition
+- 🏪 Deployed for a real gym in Jutiapa, Guatemala
+
+</td>
+<td width="50%">
+
+### 🤖 NEXUS DOC AI
+> Intelligent document processing system with **AI-powered OCR** using Google Gemini. Processes financial documents and ingests data automatically.
+
+**Stack:** `React/Vite` `Node.js/Express` `Supabase` `Google Gemini`
+
+**Highlights:**
+- 🔍 AI extracts structured data from any document format
+- 💾 Automated PostgreSQL ingestion pipeline
+- ⚡ Reduces manual data entry by ~90%
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌟 What Makes Me Different
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│  SaaS Builder                                               │
+│  I develop Leogin across web, data and desktop, from QR      │
+│  menus and order flows to the kitchen and checkout.          │
+│                                                             │
+│  AI-Assisted Development                                    │
+│  I use coding agents to automate routine work, compare      │
+│  designs and work through technical trade-offs.              │
+│                                                             │
+│  Code Review & Testing                                      │
+│  In Leogin, work goes through branches, pull requests       │
+│  and automated checks.                                      │
+└─────────────────────────────────────────────────────────────┘
+```
+
+[Instructions for coding agents](https://github.com/CrisLeonardo/Catalogos-Restaurantes/blob/main/AGENTS.md) · [Claude Code workflow](https://github.com/CrisLeonardo/Catalogos-Restaurantes/blob/main/CLAUDE.md) · [CI and automated tests](https://github.com/CrisLeonardo/Catalogos-Restaurantes/blob/main/.github/workflows/ci.yml)
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/cristopher-leonardo-zepeda-esquivel">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:crisleonardo100@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Send%20a%20message-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>"I don't wait to be ready — I build until I am."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
+</p>
